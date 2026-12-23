@@ -1,0 +1,26 @@
+// =========================================================
+// FITUR ANGGOTA 3 — Manual (slider berkelompok + preset)
+// File ini dikompilasi terpisah (dimuat otomatis lewat resources/js/app.js),
+// jadi token & mixin Bootstrap di-import di sini.
+// =========================================================
+@import '../tokens';
+@import 'bootstrap/scss/functions';
+@import 'bootstrap/scss/variables';
+@import 'bootstrap/scss/mixins';
+
+// Grup slider Cahaya / Warna / Efek di panel editor
+.ed-group { padding-bottom: 8px; }
+.ed-group-head {
+  width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 14px 0 10px; border: 0; background: none;
+  font-size: .75rem; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: $ink-500;
+  svg { transition: transform .15s; }
+  &[aria-expanded=false] svg { transform: rotate(-90deg); }
+}
+.ed-group-body { display: flex; flex-direction: column; gap: 14px; }
+.ed-group-summary { font-size: .75rem; color: $ink-300; margin-top: -6px; }
+
+// Halaman Preset Saya
+.preset-card {
+  background: $white; border: 1.5px solid $cream-200; border-radius: $radius-xl;
+  padding: 24px; display: flex; flex-direction: column; gap: 12px; height: 100%;
+}
